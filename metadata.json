@@ -1,0 +1,6 @@
+{
+  "name": "Langkah",
+  "description": "AI home fall-risk scanner for older adults. Spot preventable trip and slip hazards in seconds and build a practical fix plan.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
